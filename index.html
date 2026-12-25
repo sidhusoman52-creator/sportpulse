@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <title>SportPulse - Worldwide Cricket & Football News</title>
+
+  <meta name="description" content="SportPulse brings you worldwide cricket and football news, exclusive stories, opinions and sports analysis.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>THE WORLD OF SPORT, IN FOCUS</span>
+      <span>CRICKET • FOOTBALL • WORLDWIDE</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo">
+        <span class="logo-icon">S</span>
+        <span class="logo-text">
+          <strong>SportPulse</strong>
+          <small>SPORTS NEWS & ANALYSIS</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="navigation" id="navigation">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#latest" class="nav-link">Latest News</a>
+        <a href="#cricket" class="nav-link">Cricket</a>
+        <a href="#football" class="nav-link">Football</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- EDITORIAL LABEL -->
+    <section class="container editorial-label">
+      <span class="red-dot"></span>
+      <strong>THE SPORTPULSE EDITORIAL</strong>
+      <span class="label-line"></span>
+      <span class="label-text">Global Sports Coverage</span>
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="container hero-section">
+
+      <div class="hero-content">
+        <span class="category-tag">SPORTS & CULTURE</span>
+
+        <h1>
+          Every Game Has
+          <span>A Story.</span>
+        </h1>
+
+        <p>
+          Discover the stories, people and moments shaping
+          cricket and football around the world.
+        </p>
+
+        <div class="hero-details">
+          <span>INDEPENDENT SPORTS COVERAGE</span>
+          <span>•</span>
+          <span>GLOBAL PERSPECTIVE</span>
+        </div>
+
+        <a href="#latest" class="primary-btn">
+          Explore Stories <span>→</span>
+        </a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1200"
+          alt="Athletes competing in a stadium"
+        >
+        <div class="image-label">THE WORLD OF SPORT</div>
+      </div>
+
+    </section>
+
+    <!-- CATEGORY BANNERS -->
+    <section class="container category-section">
+
+      <a href="#cricket" class="category-box cricket-box">
+        <span class="category-number">01 / CRICKET</span>
+        <h2>Beyond the<br>Boundary.</h2>
+        <span class="category-link">Explore Cricket →</span>
+      </a>
+
+      <a href="#football" class="category-box football-box">
+        <span class="category-number">02 / FOOTBALL</span>
+        <h2>Beyond the<br>90 Minutes.</h2>
+        <span class="category-link">Explore Football →</span>
+      </a>
+
+    </section>
+
+    <!-- LATEST STORIES -->
+    <section class="container stories-section" id="latest">
+
+      <div class="section-heading">
+        <div>
+          <span class="section-eyebrow">THE LATEST FROM THE WORLD OF SPORT</span>
+          <h2>Latest Stories<span>.</span></h2>
+        </div>
+
+        <span class="section-caption">SPORTPULSE NEWSROOM</span>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Stories</button>
+        <button class="filter-btn" data-filter="cricket">Cricket</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+
+        <!-- STORY 1 -->
+        <article class="news-card" data-category="cricket">
+
+          <a href="#" class="article-link" data-article="story1">
+            <div class="news-image">
+              <img
+                src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=900"
+                alt="Cricket match"
+                loading="lazy"
+              >
+            </div>
+          </a>
+
+          <div class="news-content">
+            <span class="story-category">CRICKET</span>
+
+            <h3>
+              <a href="#" class="article-link" data-article="story1">
+                The Changing Demands of Modern International Cricket
+              </a>
+            </h3>
+
+            <p>
+              How players, teams and coaches are adapting
+              to the evolving demands of the modern game.
+            </p>
+
+            <div class="story-meta">
+              <span>SportPulse Editorial</span>
+              <span>5 MIN READ</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- STORY 2 -->
+        <article class="news-card" data-category="football">
+
+          <a href="#" class="article-link" data-article="story2">
+            <div class="news-image">
+              <img
+                src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=900"
+                alt="Football stadium"
+                loading="lazy"
+              >
+            </div>
+          </a>
+
+          <div class="news-content">
+            <span class="story-category">FOOTBALL</span>
+
+            <h3>
+              <a href="#" class="article-link" data-article="story2">
+                Understanding Football's Global Transfer Market
+              </a>
+            </h3>
+
+            <p>
+              Why recruitment, scouting and long-term
+              planning matter to clubs worldwide.
+            </p>
+
+            <div class="story-meta">
+              <span>SportPulse Editorial</span>
+              <span>6 MIN READ</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- STORY 3 -->
+        <article class="news-card" data-category="cricket">
+
+          <a href="#" class="article-link" data-article="story3">
+            <div class="news-image">
+              <img
+                src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=900"
+                alt="Cricket stadium"
+                loading="lazy"
+              >
+            </div>
+          </a>
+
+          <div class="news-content">
+            <span class="story-category">CRICKET</span>
+
+            <h3>
+              <a href="#" class="article-link" data-article="story3">
+                What Makes a Successful Cricket Captain?
+              </a>
+            </h3>
+
+            <p>
+              Leadership, communication and tactical
+              judgement are central to cricket.
+            </p>
+
+            <div class="story-meta">
+              <span>SportPulse Editorial</span>
+              <span>4 MIN READ</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- STORY 4 -->
+        <article class="news-card" data-category="football">
+
+          <a href="#" class="article-link" data-article="story4">
+            <div class="news-image">
+              <img
+                src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=900"
+                alt="Football players"
+                loading="lazy"
+              >
+            </div>
+          </a>
+
+          <div class="news-content">
+            <span class="story-category">FOOTBALL</span>
+
+            <h3>
+              <a href="#" class="article-link" data-article="story4">
+                How Football Tactics Shape the Modern Game
+              </a>
+            </h3>
+
+            <p>
+              From pressing to possession, tactical choices
+              influence how teams play.
+            </p>
+
+            <div class="story-meta">
+              <span>SportPulse Editorial</span>
+              <span>5 MIN READ</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-message" id="emptyMessage" hidden>
+        No stories found in this category.
+      </p>
+
+    </section>
+
+    <!-- CRICKET FEATURE -->
+    <section class="sport-feature" id="cricket">
+      <div class="container feature-inner">
+
+        <div class="feature-text">
+          <span>01 — CRICKET</span>
+          <h2>The Game.<br>The Passion.<br>The Stories.</h2>
+          <p>
+            From international cricket to domestic leagues,
+            discover perspectives and stories from across the game.
+          </p>
+          <a href="#latest" class="feature-btn">Explore Cricket News →</a>
+        </div>
+
+        <div class="feature-image">
+          <img
+            src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=1200"
+            alt="Cricket ground"
+            loading="lazy"
+          >
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTBALL FEATURE -->
+    <section class="sport-feature football-feature" id="football">
+      <div class="container feature-inner">
+
+        <div class="feature-image">
+          <img
+            src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1200"
+            alt="Football match"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="feature-text">
+          <span>02 — FOOTBALL</span>
+          <h2>One World.<br>One Game.<br>Endless Stories.</h2>
+          <p>
+            Follow global football through thoughtful
+            reporting, analysis and stories.
+          </p>
+          <a href="#latest" class="feature-btn">Explore Football News →</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="container about-section" id="about">
+      <span class="section-eyebrow">OUR PURPOSE</span>
+      <h2>Sport is more than a game.</h2>
+      <p>
+        SportPulse is an independent sports publication
+        dedicated to cricket and football. Our goal is to
+        bring readers original stories, useful perspectives
+        and thoughtful analysis from around the world.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-main">
+
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">SportPulse.</a>
+        <p>Cricket. Football. Worldwide.</p>
+      </div>
+
+      <div class="footer-column">
+        <strong>EXPLORE</strong>
+        <a href="#latest">Latest Stories</a>
+        <a href="#cricket">Cricket</a>
+        <a href="#football">Football</a>
+      </div>
+
+      <div class="footer-column">
+        <strong>SPORTPULSE</strong>
+        <a href="#about">About Us</a>
+        <a href="mailto:contact@sportpulse.com">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> SportPulse. All rights reserved.</span>
+      <span>INDEPENDENT SPORTS JOURNALISM</span>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER -->
+  <div class="article-modal" id="articleModal" aria-hidden="true">
+    <div class="article-modal-content">
+
+      <button class="modal-close" id="modalClose" aria-label="Close article">
+        ×
+      </button>
+
+      <span class="story-category" id="modalCategory"></span>
+      <h1 id="modalTitle"></h1>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="modal-meta" id="modalMeta"></div>
+      <img src="" alt="" id="modalImage">
+      <div class="modal-body" id="modalBody"></div>
+
+      <p class="demo-notice">
+        This is demonstration content. Replace it with verified,
+        original reporting before publication.
+      </p>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
